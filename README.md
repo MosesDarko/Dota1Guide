@@ -56,3 +56,18 @@ issue](../../issues) and include:
 This is an unofficial fan-made project. DotA and Warcraft III belong to
 their respective owners. All trademarks and game-related artwork belong
 to their respective owners.
+
+## ❤️ Support the Project
+
+If you enjoy using DotA 1 Guide and find it helpful,
+please consider supporting the project with a donation.
+
+### Donate with USDT (Tether)
+
+| Cryptocurrency | Network | Wallet Address |
+|---|---|---|
+| USDT | TRC20 (TRON) | `TNbcbgKBS7EfPZEAQohc4Tsga1aWgNDd5k` |
+| USDT | ERC20 (Ethereum) | `0x0420646accc9de9bb56df8b7a80744353b1ffff7` |
+| USDT | BEP20 (BNB Smart Chain) | `0x0420646accc9de9bb56df8b7a80744353b1ffff7` |
+
+Thank you for supporting the project!
