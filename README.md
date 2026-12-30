@@ -1,12 +1,3 @@
-::: {align="center"}
-# DotA 1 Guide
-
-**An unofficial Windows guide for DotA Allstars 6.85k**
-
-[Download Installer](../../releases/latest) · [Report an
-Issue](../../issues)
-:::
-
 ## Overview
 
 DotA 1 Guide is a Windows desktop companion for players of the classic
@@ -25,7 +16,9 @@ study the 6.85k map outside a match and prepare for your next game.
 
 ## Screenshots
 
-Add screenshots of the main window, hero pages, and item pages here.
+<img width="1341" height="866" alt="Screenshot 2026-12-30 032245" src="https://github.com/user-attachments/assets/f5be27d8-3f98-4057-9dde-be7fe28b7713" />
+
+<img width="1345" height="877" alt="Screenshot 2026-12-30 032304" src="https://github.com/user-attachments/assets/133e8f2b-ee34-4ca0-b63a-8b3a0f7b2252" />
 
 ## System Requirements
 
@@ -37,17 +30,6 @@ Add screenshots of the main window, hero pages, and item pages here.
 The exact supported Windows versions and hardware requirements have not
 been verified.
 
-## Download
-
-Download the installer from the [latest GitHub
-release](../../releases/latest).
-
-  File                    Details
-  ----------------------- -------------------
-  `DotaGuide-Setup.exe`   Windows installer
-  Size                    47.24 MiB
-  Format                  NSIS installer
-
 ### Installation
 
 1.  Download `DotaGuide-Setup.exe` from the Releases page.
@@ -58,30 +40,6 @@ release](../../releases/latest).
 
 The installer has not been executed or functionally tested for this
 documentation.
-
-### Verify the download
-
-``` powershell
-Get-FileHash .\\DotaGuide-Setup.exe -Algorithm SHA256
-```
-
-Expected SHA-256:
-
-``` text
-b56109192b48e44d062e0e578f5fd8fc3553aae6de051baf4419549b5b9bd718
-```
-
-## Project Scope
-
-  Project        Target
-  -------------- ---------------------
-  DotA 1 Guide   DotA Allstars 6.85k
-  Game           Warcraft III
-  Platform       Windows
-  Distribution   Installer
-
-This guide is version-specific. Information for other DotA Allstars maps
-or Dota 2 may differ.
 
 ## Reporting Issues
 
@@ -98,8 +56,3 @@ issue](../../issues) and include:
 This is an unofficial fan-made project. DotA and Warcraft III belong to
 their respective owners. All trademarks and game-related artwork belong
 to their respective owners.
-
-## License
-
-No software license is specified in this repository. All rights are
-reserved unless the copyright holder grants additional permissions.
